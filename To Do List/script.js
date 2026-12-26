@@ -1,13 +1,11 @@
-// Read saved tasks
+
 let tasks = JSON.parse(localStorage.getItem("tasks")) || [];
 tasks.forEach(showTask);
 
-// Save tasks
 function saveTasks() {
     localStorage.setItem("tasks", JSON.stringify(tasks));
 }
 
-// Add a new task
 function addTask() {
     let input = document.getElementById("taskInput");
     let text = input.value.trim();
@@ -24,7 +22,6 @@ function addTask() {
     input.value = "";
 }
 
-// Show one task on the page
 function showTask(task) {
     let li = document.createElement("li");
 
@@ -32,7 +29,6 @@ function showTask(task) {
     taskText.textContent = task.text;
     taskText.classList.toggle("completed", task.completed);
 
-    // Done: strike through, click again to undo
     let doneButton = document.createElement("button");
     doneButton.textContent = "Done";
     doneButton.className = "done-btn";
@@ -42,7 +38,6 @@ function showTask(task) {
         saveTasks();
     });
 
-    // Delete: remove only this task
     let deleteButton = document.createElement("button");
     deleteButton.textContent = "Delete";
     deleteButton.addEventListener("click", function() {
