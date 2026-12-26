@@ -28,3 +28,6 @@ A simple web application to manage daily tasks.
 - Add tasks using the Enter key
 - Edit existing tasks
 - Show the number of pending tasks
+## Author
+**DhanaLakshmi**
+B.Tech 3rd Year, CSE
